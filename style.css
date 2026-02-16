@@ -1,0 +1,180 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+button {
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+
+
+#odeslat:hover {
+    transform: scale(1.2) rotate(2deg);
+    background-color: rgb(111, 22, 33);
+    color: white;
+}
+
+
+
+#resetBtn {
+    position: relative;
+}
+
+#resetBtn:hover {
+    animation: shake 0.5s infinite;
+    transform: translate(10px, 10px);
+}
+
+
+@keyframes shake {
+    0% { left: 0px; }
+    25% { left: 5px; }
+    50% { left: -5px; }
+    75% { left: 5px; }
+    100% { left: 0px; }
+}
+
+
+#resetBtn:active {
+    transform: scale(1);
+    opacity: 0.6;
+}
+
+
+.car {
+    position: fixed;
+    top: 0;             
+    left: -50px;         
+    font-size: 40px;
+    animation: drive 4s infinite;
+    transform: rotateY(180deg);
+}
+
+
+@keyframes drive {
+    0% {
+        left: -50px;
+        animation-timing-function: ease-in;   
+    }
+    100% {
+        left: 110%;
+        animation-timing-function: ease-in;  
+    }
+}
+
+
+@keyframes drive {
+    0% {
+        left: -50px;
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(200px);
+    }
+    100% {
+        left: 100%;
+        transform: translateX(0);
+    }
+}
+
+
+
+
+.gear {
+    position: fixed;
+    font-size: 40px;
+    animation: moveAround 8s linear infinite;
+}
+
+
+@keyframes moveAround {
+
+    
+    0% {
+        top: 0;
+        left: 0;
+        transform: rotate(0deg);
+    }
+
+    
+    25% {
+        top: 0;
+        left: calc(100% - 40px);
+        transform: rotate(180deg);
+    }
+
+    
+    50% {
+        top: calc(100% - 40px);
+        left: calc(100% - 40px);
+        transform: rotate(360deg);
+    }
+
+    
+    75% {
+        top: calc(100% - 40px);
+        left: 0;
+        transform: rotate(540deg);
+    }
+
+    
+    100% {
+        top: 0;
+        left: 0;
+        transform: rotate(720deg);
+    }
+}
+
+@keyframes rotateGear {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#resetBtn {
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+#resetBtn:hover {
+    transform: translateY(10px);
+    animation: crazyShake 0.6s infinite;
+}
+
+
+@keyframes crazyShake {
+    0% {
+        transform: translateY(10px) scale(1);
+    }
+    20% {
+        transform: translate(3px, 10px) scale(1.1);
+    }
+    40% {
+        transform: translate(-3px, 12px) scale(0.9);
+    }
+    60% {
+        transform: translate(4px, 8px) scale(1.1);
+    }
+    80% {
+        transform: translate(-4px, 11px) scale(0.9);
+    }
+    100% {
+        transform: translateY(10px) scale(1);
+    }
+}
+
+
+#resetBtn:active {
+    animation: none;          
+    transform: scale(1);      
+    background-color: #111111;   
+    color: white;
+}
